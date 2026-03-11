@@ -5,7 +5,7 @@ Project Overview
 The site functions as a dedicated portal to aggregate video lessons, streamlining access for users while maximizing conversion to the YouTube channel. The architecture focuses on clarity, accessibility, and a mobile-first user experience.
 
 Key Implementation Features
-Semantic HTML: Structured using modern HTML5 tags (<header>, <main>, <article>, <nav>) to ensure content hierarchy and accessibility.
+Semantic HTML: Structured using modern HTML5 tags to ensure content hierarchy and accessibility.
 
 Responsive Layout: Built with CSS Grid and Flexbox to ensure consistent rendering across mobile, tablet, and desktop devices.
 
